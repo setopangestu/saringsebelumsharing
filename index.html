@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saring Sebelum Sharing | Kelompok 6 Pancasila</title>
+  <meta name="description" content="Website belajar singkat tentang moderasi beragama dan toleransi di era digital. Cek dulu, baru bagi.">
+  <meta name="theme-color" content="#0e1b2c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Terapkan tema tersimpan sebelum halaman tampil agar tidak berkedip
+    try { var t = localStorage.getItem('tema'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#beranda">Lompat ke konten</a>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#beranda" aria-label="Saring Sebelum Sharing, ke beranda">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 7h22l-8.5 10.2V25l-5-2.6v-5.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="23.5" cy="23.5" r="4.5" fill="var(--teal)"/><path d="M21.4 23.5l1.5 1.5 2.7-3" fill="none" stroke="var(--bg)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Saring Sebelum Sharing</span>
+      </a>
+
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#latar">Latar Belakang</a>
+        <a href="#belajar">Belajar</a>
+        <a href="#proses">Proses</a>
+        <a href="#uji">Uji Coba</a>
+        <a href="#tim">Tim dan FAQ</a>
+        <a href="#referensi">Referensi</a>
+      </nav>
+
+      <div class="tools">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti ke tema terang" title="Ganti tema">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 119.5 4a7 7 0 0010.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ BERANDA ============ -->
+    <section class="hero" id="beranda">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker">Kelompok 6 · Mata kuliah Pancasila</p>
+          <h1>Gerakan Saring Sebelum Sharing</h1>
+          <p class="hero-sub">Belajar tiga kebiasaan sederhana agar ruang digital kita tetap sejuk: cek informasi, keluar dari gelembung, dan hormati perbedaan.</p>
+          <p class="hero-goal">Proyek ini bertujuan mewujudkan moderasi beragama dan toleransi lintas iman di ruang digital, dengan saring sebelum sharing sebagai caranya.</p>
+          <div class="actions">
+            <a class="btn primary" href="#belajar">Mulai Belajar</a>
+            <a class="btn ghost" href="#proses">Lihat Prosesnya</a>
+          </div>
+          <p class="tagline">Cek dulu, baru bagi.</p>
+        </div>
+
+        <!-- Satu momen animasi utama: pesan berantai disaring lewat tiga langkah -->
+        <div class="demo" id="demo" aria-label="Ilustrasi: pesan berantai diperiksa lewat tiga langkah sebelum dibagikan">
+          <div class="phone">
+            <div class="bubble in">
+              <small>Diteruskan berkali-kali</small>
+              <p>“Sebarkan! Ajaran mereka ternyata begini…”</p>
+            </div>
+            <ul class="checks" aria-hidden="true">
+              <li><i></i>Periksa sumber dan tanggalnya</li>
+              <li><i></i>Cari konteks utuhnya</li>
+              <li><i></i>Cocokkan dengan situs cek fakta</li>
+            </ul>
+            <div class="verdict" aria-hidden="true">
+              <span class="v-ragu">Masih ragu? Jangan dibagikan.</span>
+              <span class="v-ok">Sudah jelas. Boleh dibagikan.</span>
+            </div>
+          </div>
+          <button class="replay" id="replay" type="button">Putar ulang</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LATAR BELAKANG ============ -->
+    <section class="section" id="latar">
+      <div class="wrap narrow">
+        <h2>Latar Belakang</h2>
+        <p class="lead">Kerukunan umat beragama di Indonesia terus membaik. Namun, ruang digital punya tantangannya sendiri.</p>
+
+        <div class="stats">
+          <figure class="stat">
+            <div class="num">77,89</div>
+            <figcaption>Indeks Kerukunan Umat Beragama (IKUB) 2025, tertinggi sejak survei pertama tahun 2015. Naik dari 76,47 pada 2024.</figcaption>
+            <cite>Sumber: Kemenag, dirilis Desember 2025</cite>
+          </figure>
+          <figure class="stat">
+            <div class="num">3,54<span> / 5</span></div>
+            <figcaption>Indeks literasi digital nasional 2022. Pilar keamanan digital menjadi yang terendah.</figcaption>
+            <cite>Sumber: Komdigi dan Katadata Insight Center, 2022</cite>
+          </figure>
+          <figure class="stat">
+            <div class="num">1.241</div>
+            <figcaption>Responden Muslim di 34 provinsi dalam survei PPIM UIN Jakarta. Generasi muda banyak mengonsumsi konten keagamaan lewat media.</figcaption>
+            <cite>Sumber: PPIM UIN Jakarta, 2021</cite>
+          </figure>
+        </div>
+
+        <p>Artinya, kerukunan yang sudah baik perlu dijaga, termasuk di kolom komentar dan grup percakapan. Proyek ini mengajak generasi muda memulainya dari kebiasaan kecil.</p>
+      </div>
+    </section>
+
+    <!-- ============ BELAJAR ============ -->
+    <section class="section alt" id="belajar">
+      <div class="wrap">
+        <h2>Belajar: tiga modul, tiga kebiasaan</h2>
+        <p class="lead">Setiap modul menjawab satu akar masalah, punya satu poster, dan ditutup dengan mini kuis tiga soal.</p>
+
+        <div class="modul-nav" role="tablist" aria-label="Pilih modul">
+          <button role="tab" id="tab-m1" aria-controls="m1" aria-selected="true" type="button"><b>Modul 1</b><span>Cek Dulu, Baru Bagi</span></button>
+          <button role="tab" id="tab-m2" aria-controls="m2" aria-selected="false" type="button" tabindex="-1"><b>Modul 2</b><span>Keluar dari Gelembung</span></button>
+          <button role="tab" id="tab-m3" aria-controls="m3" aria-selected="false" type="button" tabindex="-1"><b>Modul 3</b><span>Beda Iman, Tetap Bersaudara</span></button>
+        </div>
+
+        <!-- MODUL 1 -->
+        <article class="modul" id="m1" role="tabpanel" aria-labelledby="tab-m1">
+          <div class="modul-grid">
+            <div class="modul-body">
+              <h3>Modul 1. Cek Dulu, Baru Bagi</h3>
+              <p class="goal"><strong>Tujuan belajar.</strong> Setelah modul ini, kamu bisa memeriksa informasi keagamaan dalam tiga langkah sebelum membagikannya.</p>
+              <p>Memeriksa kebenaran informasi sebelum mempercayai atau menyebarkannya dikenal sebagai <em>tabayyun</em> (verifikasi), dan dirujuk dari QS. Al-Hujurat ayat 6. Di ruang digital, ini sejalan dengan pilar etika dan keamanan digital dalam kerangka literasi digital Komdigi. Kajian di Jurnal Bimas Islam (Mandala dkk., 2024) menyarankan pengecekan sumber, isi, dan waktu pembuatan konten keagamaan.</p>
+
+              <h4>Tiga langkah</h4>
+              <ol class="steps">
+                <li><strong>Periksa sumbernya dan tanggalnya.</strong> Siapa yang menyampaikan, kapan dibuat, dan apakah rujukannya jelas?</li>
+                <li><strong>Cari konteks utuhnya.</strong> Cari versi lengkap, bukan potongan. Potongan ceramah bisa mengubah makna.</li>
+                <li><strong>Cocokkan dengan situs cek fakta.</strong> Misalnya <a href="https://turnbackhoax.id" target="_blank" rel="noopener noreferrer">turnbackhoax.id</a> (Mafindo) dan <a href="https://cekfakta.com" target="_blank" rel="noopener noreferrer">cekfakta.com</a> (kolaborasi Mafindo, AJI, dan AMSI).</li>
+              </ol>
+
+              <blockquote class="pegangan">Masih ragu? Jangan dibagikan.</blockquote>
+              <p class="src">Sumber: QS. Al-Hujurat ayat 6; Komdigi dan Katadata Insight Center, 2022; Mandala dkk., 2024. Terjemahan ayat dapat dibaca di <a href="https://quran.kemenag.go.id" target="_blank" rel="noopener noreferrer">quran.kemenag.go.id</a>.</p>
+            </div>
+            <aside class="poster-slot">
+              <div class="poster" data-poster="1" data-title="Cek Dulu, Baru Bagi">
+                <img src="images/poster-1.png" alt="Poster 1: Cek Dulu, Baru Bagi" loading="lazy">
+                <div class="poster-ph"><b>Poster 1</b><span>Cek Dulu, Baru Bagi</span><small>Poster menyusul</small></div>
+              </div>
+            </aside>
+          </div>
+          <div class="quiz" data-quiz="m1"></div>
+        </article>
+
+        <!-- MODUL 2 -->
+        <article class="modul" id="m2" role="tabpanel" aria-labelledby="tab-m2" hidden>
+          <div class="modul-grid">
+            <div class="modul-body">
+              <h3>Modul 2. Keluar dari Gelembung</h3>
+              <p class="goal"><strong>Tujuan belajar.</strong> Memahami echo chamber dengan benar dan punya kebiasaan berkomentar santun.</p>
+              <p><em>Echo chamber</em> (ruang gema) adalah ruang media tertutup yang memperkuat pesan di dalamnya dan melindunginya dari bantahan. Kajian Reuters Institute (2022) menyimpulkan echo chamber jauh lebih jarang dari yang dikira dan tidak menemukan dukungan untuk hipotesis <em>filter bubble</em>. Perkiraan di Inggris, sekitar 6 sampai 8 persen publik berada dalam echo chamber berita daring yang partisan (data Inggris, bukan Indonesia).</p>
+              <p>Pilihan sendiri, terutama pada kelompok kecil yang sangat partisan, ikut berperan. Jadi, kita tidak sekadar korban algoritma. Kebiasaan memilih siapa yang kita ikuti ikut menentukan.</p>
+
+              <h4>Empat kebiasaan</h4>
+              <ul class="habits">
+                <li>Ikuti beragam sumber tepercaya.</li>
+                <li>Beri jeda sebelum membalas.</li>
+                <li>Kritik gagasan, bukan pribadi orangnya.</li>
+                <li>Laporkan ujaran kebencian, jangan dilayani.</li>
+              </ul>
+              <p><strong>Kaitan dengan literasi digital.</strong> Etika berkomentar termasuk pilar etika digital (Komdigi).</p>
+              <p class="src">Sumber: Arguedas dkk. (Reuters Institute), 2022; Komdigi dan Katadata Insight Center, 2022.</p>
+            </div>
+            <aside class="poster-slot">
+              <div class="poster" data-poster="2" data-title="Keluar dari Gelembung">
+                <img src="images/poster-2.png" alt="Poster 2: Keluar dari Gelembung" loading="lazy">
+                <div class="poster-ph"><b>Poster 2</b><span>Keluar dari Gelembung</span><small>Poster menyusul</small></div>
+              </div>
+            </aside>
+          </div>
+          <div class="quiz" data-quiz="m2"></div>
+        </article>
+
+        <!-- MODUL 3 -->
+        <article class="modul" id="m3" role="tabpanel" aria-labelledby="tab-m3" hidden>
+          <div class="modul-grid">
+            <div class="modul-body">
+              <h3>Modul 3. Beda Iman, Tetap Bersaudara</h3>
+              <p class="goal"><strong>Tujuan belajar.</strong> Memahami moderasi beragama dan menghubungkannya dengan tiga sila pertama Pancasila.</p>
+              <p>Moderasi beragama adalah cara pandang, sikap, dan praktik beragama yang mengambil jalan tengah: adil dan tidak ekstrem. Moderasi tidak berarti mengompromikan prinsip dasar atau ritual pokok agama. Orang yang taat pada ajarannya tetap bisa moderat.</p>
+
+              <h4>Empat indikator (Kemenag, 2019)</h4>
+              <div class="indikator">
+                <div><b>Komitmen kebangsaan</b><span>Menerima Pancasila, UUD 1945, dan nasionalisme.</span></div>
+                <div><b>Toleransi</b><span>Memberi ruang bagi orang lain berkeyakinan dan berpendapat, meski berbeda.</span></div>
+                <div><b>Anti-kekerasan</b><span>Menolak cara kekerasan atau ekstrem atas nama agama.</span></div>
+                <div class="extra"><b>Akomodatif terhadap budaya lokal</b><span>Menerima praktik keagamaan yang selaras dengan budaya setempat, selama tidak bertentangan dengan pokok ajaran.</span></div>
+              </div>
+              <p class="note">Proyek ini berfokus pada tiga indikator pertama. Indikator keempat dibahas di sini sebagai penjelasan tambahan dan tidak punya poster sendiri.</p>
+
+              <p><strong>Dasar hukum.</strong> Pasal 29 ayat (2) UUD 1945 menjamin kemerdekaan tiap penduduk untuk memeluk agamanya dan beribadat menurut agama dan kepercayaannya. Perpres Nomor 58 Tahun 2023 mengatur penguatan moderasi beragama.</p>
+
+              <h4>Tiga sila di ruang digital <span class="tag">usulan kelompok</span></h4>
+              <ul class="sila">
+                <li><b>Sila 1</b> Ketuhanan Yang Maha Esa. Dekat dengan toleransi: hormati keyakinan orang lain, jangan merendahkan ibadah di kolom komentar.</li>
+                <li><b>Sila 2</b> Kemanusiaan yang Adil dan Beradab. Dekat dengan anti-kekerasan: perlakukan sesama dengan adil, tolak ujaran kebencian dan perundungan siber.</li>
+                <li><b>Sila 3</b> Persatuan Indonesia. Dekat dengan komitmen kebangsaan: bagikan yang mempersatukan.</li>
+              </ul>
+              <p class="src">Sumber: Kemenag, 2019; UUD 1945 Pasal 29 ayat (2); Sekretariat Kabinet RI, 2023. Pemetaan sila bersifat usulan kelompok, bukan kutipan sumber.</p>
+            </div>
+            <aside class="poster-slot">
+              <div class="poster" data-poster="3" data-title="Beda Iman, Tetap Bersaudara">
+                <img src="images/poster-3.png" alt="Poster 3: Beda Iman, Tetap Bersaudara" loading="lazy">
+                <div class="poster-ph"><b>Poster 3</b><span>Beda Iman, Tetap Bersaudara</span><small>Poster menyusul</small></div>
+              </div>
+            </aside>
+          </div>
+          <div class="quiz" data-quiz="m3"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROSES ============ -->
+    <section class="section" id="proses">
+      <div class="wrap">
+        <h2>Proses</h2>
+        <p class="lead">Proyek dikerjakan dengan pendekatan Human-Centered Design Thinking (Brown, 2009). Pilih tahap untuk melihat ringkasannya.</p>
+
+        <ol class="stages" role="tablist" aria-label="Tahap proses">
+          <li><button role="tab" id="st-1" aria-controls="sp-1" aria-selected="true" type="button">Empathize</button></li>
+          <li><button role="tab" id="st-2" aria-controls="sp-2" aria-selected="false" type="button" tabindex="-1">Define</button></li>
+          <li><button role="tab" id="st-3" aria-controls="sp-3" aria-selected="false" type="button" tabindex="-1">Ideate</button></li>
+          <li><button role="tab" id="st-4" aria-controls="sp-4" aria-selected="false" type="button" tabindex="-1">Prototype</button></li>
+          <li><button role="tab" id="st-5" aria-controls="sp-5" aria-selected="false" type="button" tabindex="-1">Test</button></li>
+        </ol>
+
+        <div class="stage-panel" id="sp-1" role="tabpanel" aria-labelledby="st-1">
+          <p>Memahami pengalaman generasi muda di ruang digital: apa yang dilihat, didengar, dirasakan, dan dilakukan.</p>
+          <div class="cards4">
+            <div><h5>Apa yang dilihat</h5><p>Konten provokatif atau potongan ceramah di luar konteks, perdebatan di kolom komentar, kecenderungan echo chamber pada media sosial, serta hadirnya konten edukasi lintas iman dari kreator muda.</p></div>
+            <div><h5>Apa yang didengar</h5><p>Narasi eksklusif dari sebagian pemengaruh digital, pesan berantai atau hoaks di grup percakapan tanpa tabayyun, kekhawatiran teman sebaya terhadap cyberbullying, serta seruan tokoh moderat mengenai ukhuwah insaniyah (persaudaraan kemanusiaan).</p></div>
+            <div><h5>Apa yang dipikirkan dan dirasakan</h5><p>Cemas dan lelah (digital fatigue) akibat polarisasi, khawatir relasi sosial merenggang, serta sadar bahwa literasi digital dan keagamaan penting agar ruang digital tetap inklusif.</p></div>
+            <div><h5>Apa yang dilakukan</h5><p>Menerapkan saring sebelum sharing, menghindari debat kusir di kolom komentar, melaporkan ujaran kebencian atau hoaks, dan aktif membagikan narasi toleransi serta kolaborasi sosial.</p></div>
+          </div>
+          <p class="method"><strong>Metode.</strong> Diskusi kelompok dan studi pustaka.</p>
+        </div>
+
+        <div class="stage-panel" id="sp-2" role="tabpanel" aria-labelledby="st-2" hidden>
+          <p><strong>Pola masalah.</strong> Generasi muda dan pengguna media sosial sering terpapar konten keagamaan yang provokatif (potongan ceramah di luar konteks), perdebatan kusir dan ujaran kebencian bernuansa SARA di kolom komentar, serta pesan berantai atau hoaks tanpa tabayyun di grup percakapan. Kondisi ini dapat diperkuat oleh pilihan sumber sendiri dan personalisasi algoritma, sehingga memicu kelelahan digital, rasa takut berpendapat karena ancaman cyberbullying, dan kekhawatiran akan renggangnya relasi sosial di dunia nyata.</p>
+          <p><strong>Kebutuhan utama pengguna.</strong> Ruang digital yang aman dan inklusif untuk berdialog lintas iman, peningkatan literasi digital dan pemahaman keagamaan yang moderat, pedoman praktis verifikasi (saring sebelum sharing atau tabayyun), serta lebih banyak konten kreatif dan narasi sejuk dari tokoh moderat maupun kreator muda.</p>
+          <h5>Tiga akar masalah</h5>
+          <ol class="roots">
+            <li>Kebiasaan verifikasi (tabayyun) dan literasi digital yang belum kuat, sehingga mudah terprovokasi potongan ceramah di luar konteks, judul clickbait, dan hoaks berantai.</li>
+            <li>Kebiasaan memilih sumber yang sepandangan, yang dapat diperkuat personalisasi algoritma (echo chamber), sehingga pengguna jarang bertemu sudut pandang lain.</li>
+            <li>Menguatnya narasi eksklusif dan sikap mudah menghakimi perbedaan pandangan keagamaan maupun tradisi lokal oleh sebagian pemengaruh (influencer) digital.</li>
+          </ol>
+          <div class="callout"><strong>Rumusan masalah.</strong> Bagaimana meningkatkan literasi digital generasi muda, khususnya kebiasaan memverifikasi informasi keagamaan dan berkomentar santun, agar sikap moderasi beragama dan toleransi lintas iman dapat terwujud di ruang digital?</div>
+          <p><strong>Batasan.</strong> Masalah dibatasi pada peningkatan kesadaran moderasi beragama dan toleransi di kalangan generasi muda (mahasiswa dan pengguna aktif media sosial) melalui penguatan kebiasaan saring sebelum sharing (tabayyun), etika berkomentar santun, dan penyebaran konten edukatif lintas iman yang menyejukkan. Proyek merujuk empat indikator Kemenag dan berfokus pada tiga: komitmen kebangsaan, toleransi, dan anti-kekerasan. Indikator akomodatif terhadap budaya lokal dibahas sebagai penjelasan tambahan.</p>
+        </div>
+
+        <div class="stage-panel" id="sp-3" role="tabpanel" aria-labelledby="st-3" hidden>
+          <p><strong>Ide awal.</strong> Website belajar singkat bertajuk “Saring Sebelum Sharing” yang memuat tiga modul: langkah verifikasi informasi keagamaan (tabayyun), etika berkomentar santun, dan pesan toleransi lintas iman, dilengkapi tiga poster dan mini kuis.</p>
+          <h5>Tiga alternatif hasil brainstorming</h5>
+          <ul class="alts">
+            <li>Seri poster karusel infografis tentang echo chamber dan bahaya potongan ceramah di luar konteks.</li>
+            <li>E-poster saku berisi tiga langkah “Cek Dulu, Baru Bagi”. Gagasan ini digabung ke solusi utama sebagai panduan “Cek Dulu” di website.</li>
+            <li>Poster kampanye nilai toleransi lintas iman, dilengkapi ajakan berkomentar santun.</li>
+          </ul>
+          <div class="callout"><strong>Solusi yang disepakati.</strong> Website belajar dengan tiga modul tematik dan tiga poster: (1) “Cek Dulu, Baru Bagi”, (2) “Keluar dari Gelembung”, dan (3) “Beda Iman, Tetap Bersaudara” (berdasarkan Sila Pertama, Kedua, dan Ketiga Pancasila). Poster memuat QR Code ke website dan disebarkan lewat Instagram, status WhatsApp, serta grup kelas atau kampus.</div>
+          <p><strong>Alasan memilih.</strong> Generasi muda mengalami kelelahan digital, sehingga butuh pesan singkat, sejuk, dan mudah dicerna. Poster mudah dibagikan dan dibuat dengan Canva. Website melengkapinya sebagai tempat belajar lebih dalam lewat modul dan kuis, sekaligus tempat sumber yang bisa diklik. Modul 1 menjawab akar masalah pertama, modul 2 yang kedua, dan modul 3 yang ketiga.</p>
+          <p><strong>Manfaat.</strong> Meningkatkan keterampilan memverifikasi informasi keagamaan, mengurangi eskalasi debat kusir, ujaran kebencian, dan perundungan siber, serta menciptakan ruang digital yang lebih inklusif dan mempererat kerukunan lintas iman.</p>
+        </div>
+
+        <div class="stage-panel" id="sp-4" role="tabpanel" aria-labelledby="st-4" hidden>
+          <p><strong>Bentuk prototype.</strong> Website belajar “Saring Sebelum Sharing” (tiga modul, mini kuis, panduan Cek Dulu) dan tiga poster tematik berukuran feed Instagram yang menaut ke website lewat QR Code. Website juga memuat tautan situs cek fakta tepercaya dan daftar sumber.</p>
+          <h5>Alur halaman</h5>
+          <ol class="flow">
+            <li>Beranda</li><li>Latar Belakang</li><li>Modul 1</li><li>Modul 2</li><li>Modul 3</li><li>Proses</li><li>Uji Coba dan Umpan Balik</li><li>Tim dan FAQ</li><li>Referensi</li>
+          </ol>
+          <p><strong>Kendala yang diprediksi.</strong> Pesan poster berisiko terlewat saat scroll cepat jika teks terlalu padat, dan sebagian pengguna enggan memindai QR Code karena khawatir phishing.</p>
+          <p><strong>Strategi.</strong> Ilustrasi bersih, tipografi jelas, teks dirangkum menjadi poin singkat dengan palet sejuk; sertakan shortlink yang jelas di samping QR Code; hubungi responden secara personal agar mau mengisi kuesioner.</p>
+        </div>
+
+        <div class="stage-panel" id="sp-5" role="tabpanel" aria-labelledby="st-5" hidden>
+          <div class="callout muted"><strong>Uji coba belum dilaksanakan.</strong> Hasil akan ditampilkan di sini setelah data benar-benar terkumpul. Rencananya ada di bagian berikut.</div>
+          <p><a class="link-btn" href="#uji">Lihat rencana uji coba</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UJI COBA ============ -->
+    <section class="section alt" id="uji">
+      <div class="wrap narrow">
+        <h2>Uji Coba dan Umpan Balik</h2>
+        <p class="lead">Kami mengajak pengunjung mengisi Google Form singkat. Masukanmu menjadi bahan revisi.</p>
+
+        <h4>Tujuan</h4>
+        <p>Mengukur kejelasan pesan, daya tarik tampilan, kemudahan akses website dan QR Code, serta kesediaan generasi muda menerapkan dan membagikan ulang materi.</p>
+
+        <h4>Langkah pelaksanaan</h4>
+        <ol class="steps">
+          <li>Menyusun naskah final dan membangun website beserta tiga poster.</li>
+          <li>Mengunggah website sehingga memiliki alamat tetap, lalu menautkan alamat itu ke QR Code pada poster.</li>
+          <li>Membagikan website dan poster kepada minimal 15 sampai 20 responden mahasiswa atau pengguna media sosial melalui Instagram, status WhatsApp, dan grup kelas atau kampus.</li>
+          <li>Mengumpulkan umpan balik melalui Google Form.</li>
+          <li>Mengolah hasil dan merevisi prototipe berdasarkan masukan.</li>
+        </ol>
+
+        <h4>Pertanyaan di formulir <span class="tag">skala 1 sampai 5, kecuali disebut lain</span></h4>
+        <ol class="qlist">
+          <li>Pesan di website mudah dipahami.</li>
+          <li>Tampilan website dan poster menarik.</li>
+          <li>Website mudah dibuka dari ponsel atau lewat QR Code.</li>
+          <li>Setelah belajar, saya lebih paham langkah mengecek informasi keagamaan sebelum membagikan.</li>
+          <li>Saya bersedia membagikan poster ini ke teman atau grup (ya, mungkin, tidak).</li>
+          <li>Masukan atau saran perbaikan (isian bebas).</li>
+        </ol>
+
+        <div class="feedback">
+          <a class="btn primary" id="formBtn" href="#uji" target="_blank" rel="noopener noreferrer">Isi Umpan Balik</a>
+          <p class="form-note" id="formNote" hidden>Tautan Google Form belum dipasang. Isi <code>FORM_URL</code> di script.js.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIM DAN FAQ ============ -->
+    <section class="section" id="tim">
+      <div class="wrap">
+        <h2>Tim dan FAQ</h2>
+        <div class="tim-grid">
+          <div>
+            <h3>Tim</h3>
+            <p>Kelompok 6, mata kuliah Pancasila.</p>
+            <ul class="members">
+              <li><span class="avatar" aria-hidden="true">LA</span><div><b>Lexa Ardelia</b><small>Ketua</small></div></li>
+              <li><span class="avatar" aria-hidden="true">MF</span><div><b>Muhamad Fadli</b><small>Anggota</small></div></li>
+              <li><span class="avatar" aria-hidden="true">MR</span><div><b>Muhamad Ridza</b><small>Anggota</small></div></li>
+              <li><span class="avatar" aria-hidden="true">SA</span><div><b>Seto Aji Pangestu</b><small>Anggota</small></div></li>
+            </ul>
+            <p class="dosen">Dosen pengampu: Dr. Mas Fierna Janvierna Lusie Putri, S.Pd., M.Pd.</p>
+          </div>
+
+          <div>
+            <h3>Pertanyaan umum</h3>
+            <div class="faq">
+              <details>
+                <summary>Apa itu moderasi beragama?</summary>
+                <div><p>Cara pandang, sikap, dan praktik beragama yang mengambil jalan tengah: adil dan tidak ekstrem. Kemenag (2019) merumuskan empat indikatornya: komitmen kebangsaan, toleransi, anti-kekerasan, dan akomodatif terhadap budaya lokal. Lihat Modul 3.</p></div>
+              </details>
+              <details>
+                <summary>Apa itu tabayyun?</summary>
+                <div><p>Memeriksa kebenaran informasi sebelum mempercayai atau menyebarkannya (verifikasi), dengan rujukan QS. Al-Hujurat ayat 6.</p></div>
+              </details>
+              <details>
+                <summary>Apa itu echo chamber?</summary>
+                <div><p>Ruang media tertutup yang memperkuat pesan di dalamnya. Riset menunjukkan tidak seluas yang dikira, dan pilihan sumber kita ikut berperan.</p></div>
+              </details>
+              <details>
+                <summary>Bagaimana menanggapi ujaran kebencian?</summary>
+                <div><p>Jangan dilayani, laporkan lewat fitur platform, tarik napas sebelum membalas, dan kritik gagasannya dengan santun jika perlu.</p></div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REFERENSI ============ -->
+    <section class="section alt" id="referensi">
+      <div class="wrap narrow">
+        <h2>Referensi</h2>
+        <ul class="refs">
+          <li>Arguedas, A. R., Robertson, C. T., Fletcher, R., &amp; Nielsen, R. K. (2022). <i>Echo chambers, filter bubbles, and polarisation: A literature review</i>. Reuters Institute for the Study of Journalism. <a href="https://ora.ox.ac.uk/objects/uuid:6e357e97-7b16-450a-a827-a92c93729a08" target="_blank" rel="noopener noreferrer">Buka</a></li>
+          <li>Brown, T. (2009). <i>Change by design</i>. HarperBusiness.</li>
+          <li>Kementerian Agama RI. (2019). <i>Moderasi beragama</i>. Badan Litbang dan Diklat Kementerian Agama RI.</li>
+          <li>Kementerian Komunikasi dan Informatika &amp; Katadata Insight Center. (2022). <i>Status literasi digital di Indonesia 2022</i>. <a href="https://data.komdigi.go.id/publikasi/document/indeks-literasi-digital-2022" target="_blank" rel="noopener noreferrer">Buka</a></li>
+          <li>Mandala, I., Witro, D., &amp; Juraidi. (2024). Transformasi moderasi beragama berbasis digital. <i>Jurnal Bimas Islam</i>, 17(1).</li>
+          <li>PPIM UIN Syarif Hidayatullah Jakarta. (2021). <i>Beragama ala anak muda</i> (survei). <a href="https://uinjkt.ac.id" target="_blank" rel="noopener noreferrer">uinjkt.ac.id</a></li>
+          <li>Sekretariat Kabinet RI. (2023). <i>Presiden Jokowi terbitkan Perpres 58/2023 tentang Penguatan Moderasi Beragama</i>. <a href="https://setkab.go.id/presiden-jokowi-terbitkan-perpres-58-2023-tentang-penguatan-moderasi-beragama/" target="_blank" rel="noopener noreferrer">Buka</a></li>
+          <li>UIN Sunan Kalijaga. (2025). <i>11 years of the Religious Harmony Index survey: 2025 marks a new high</i>. <a href="https://uin-suka.ac.id/en/show/berita/3289-1/11-years-of-the-religious-harmony-index-survey-2025-marks-a-new-high" target="_blank" rel="noopener noreferrer">Buka</a></li>
+          <li>Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (Pembukaan alinea keempat dan Pasal 29 ayat 2).</li>
+          <li>Situs cek fakta: <a href="https://turnbackhoax.id" target="_blank" rel="noopener noreferrer">turnbackhoax.id</a> (Mafindo) dan <a href="https://cekfakta.com" target="_blank" rel="noopener noreferrer">cekfakta.com</a> (Mafindo, AJI, AMSI).</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p><b>Gerakan Saring Sebelum Sharing:</b> Moderasi Beragama dan Toleransi di Era Digital</p>
+      <p>Kelompok 6 · Pancasila · Cek dulu, baru bagi.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
